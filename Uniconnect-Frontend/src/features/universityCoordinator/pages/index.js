@@ -1,0 +1,9 @@
+export { default as UniCoordinatorDashboard } from "./UniCoordinatorDashboard";
+export { default as UniCoordinatorProfilePage } from "./UniCoordinatorProfilePage";
+export { default as AllStudentsPage } from "./AllStudentsPage";
+export { default as AllCompaniesPage } from "./AllCompaniesPage";
+export { default as RecommendStudentsPage } from "./RecommendStudentsPage";
+export { default as MonitorProgressPage } from "./MonitorProgressPage";
+export { default as EvaluationsPage } from "./EvaluationsPage";
+export { default as TrackInternshipStatusPage } from "./TrackInternshipStatusPage";
+export { default as UniCoordinatorStudentProfilePage } from "./UniCoordinatorStudentProfilePage";

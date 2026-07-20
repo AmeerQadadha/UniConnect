@@ -1,0 +1,12 @@
+export { default as StudentDashboard } from "./StudentDashboard";
+export { default as StudentProfilePage } from "./StudentProfilePage";
+export { default as EditProfilePage } from "./EditProfilePage";
+export { default as ManageCVPage } from "./ManageCVPage";
+export { default as BrowseInternshipsPage } from "./BrowseInternshipsPage";
+export { default as InternshipDetailsPage } from "./InternshipDetailsPage";
+export { default as RecommendedInternshipsPage } from "./RecommendedInternshipsPage";
+export { default as ApplyInternshipsPage } from "./ApplyInternshipsPage";
+export { default as MyApplicationsPage } from "./MyApplicationsPage";
+export { default as ApplicationStatusPage } from "./ApplicationStatusPage";
+export { default as InterviewDetailsPage } from "./InterviewDetailsPage";
+export { default as CurrentInternPage } from "./CurrentInternPage";

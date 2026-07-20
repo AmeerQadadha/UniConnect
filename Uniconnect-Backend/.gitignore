@@ -1,0 +1,7 @@
+node_modules/
+uploads/cvs/*
+!uploads/cvs/.gitkeep
+.env
+*.log
+.DS_Store
+npm-debug.log*
