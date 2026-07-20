@@ -1,2 +1,4 @@
 # UniConnect
 UniConnect is a web-based internship management platform that connects students, companies, university coordinators, and internship coordinators in one system
+
+Students can create profiles, upload CVs, browse internships, receive CV-based recommendations, apply for opportunities, and track their application status. Companies can create profiles, post internships, review applicants, respond to applications, and manage interviews. University coordinators and internship coordinators can follow students’ training progress, give assignments, review submissions, and support the internship process. The system also includes internal mail, notifications, and administrative controls for managing users and coordinator approvals. UniConnect was implemented as a full-stack web application using a React frontend, a Node.js/Express backend, and a PostgreSQL database.
